@@ -1,0 +1,11 @@
+{
+  "name": "responsive-dom-linter",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "dom-lint": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
